@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+# Local data and generated inspection output
+dataset/
+logs/
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.cache
+*.log
+*.zip
+
+# Trained model artifacts
+models/
+*.pt

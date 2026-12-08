@@ -1,0 +1,9 @@
+# Add/update these values in config.py after the calibration phase.
+# Do NOT treat these as final production thresholds yet.
+
+# Normalized ovality limit - set after good/defective calibration.
+OVALITY_RATIO_LIMIT = 1.010
+
+# Kept only for compatibility with existing production code.
+# Prefer normalized radial deviation for camera-distance independence.
+OVALITY_RADIAL_DEVIATION_LIMIT_PX = 8.0
